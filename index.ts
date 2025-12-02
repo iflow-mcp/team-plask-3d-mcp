@@ -1,8 +1,10 @@
+#!/usr/bin/env node
+
 import { FastMCP } from "fastmcp";
 import { tools } from "./packages/src/tool";
 
 const server = new FastMCP({
-  name: "Addition",
+  name: "3D MCP",
   version: "1.0.0",
 });
 
@@ -15,6 +17,4 @@ Object.entries(tools).forEach(([toolName, tool]) => {
   });
 });
 
-server.start({
-  transportType: "stdio",
-});
+server.start();
